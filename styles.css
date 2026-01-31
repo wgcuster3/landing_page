@@ -1,0 +1,183 @@
+body {
+    font-family: roboto, sans-serif;
+    margin: 0;
+    /* Do I need this for this project? My guess is no since I don't need to flex end the footer */
+    /*min-height: 100vh;*/
+    display: flex;
+    flex-direction: column;
+}
+
+.hero {
+    background-color: #1F2937;
+    padding: 0 32px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+.header ul {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.header li {
+    list-style-type: none;
+}
+
+.hero-body {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px 0;
+    gap: 30px;
+}
+
+.left,
+.right {
+    flex-basis: 50%;
+    flex-grow: 1;
+}
+
+button {
+    background-color: #3882F6;
+    color: #E5E7EB;
+    border: none;
+    border-radius: 5px;
+    margin: 10px 0;
+    padding: 5px 16px;
+}
+
+.main-text {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.secondary-text,
+.header li {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.action-text {
+    font-size: 20px;
+    font-weight: 700;
+    color: #E5E7EB;
+}
+
+.placeholder {
+    background-color: gray;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.information {
+    padding: 40px;
+}
+
+.info-title {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.info-row-item {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-row-item-img {
+    width: 120px;
+    height: 120px;
+    border: 2px solid #3882F6;
+    border-radius: 8px;
+}
+
+.info-row-item-text {
+    font-size: 18px;
+    font-weight: 300;
+    color: #1F2937;
+    max-width: 120px;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote-text {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    width: 70%;
+}
+
+.quote-credit{
+    font-size: 20px;
+    font-weight: 900;
+    display: flex;
+    justify-content: flex-end;
+}
+        
+.action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.call-to-action-box {
+    background-color: #3882F6;
+    display: flex;
+    width: 80%;
+    padding: 30px 40px;
+    border-radius: 10px;
+}
+
+.cta-text-box {
+    flex-basis: 75%;
+}
+
+.cta-button-box {
+    flex-basis: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cta-button-box button {
+    border: 1px solid white;
+}
+
+.footer {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
